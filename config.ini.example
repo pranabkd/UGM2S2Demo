@@ -1,0 +1,10 @@
+[openai]
+# Copy this file to config.ini for local development.
+# Do not commit config.ini because it contains your real OpenAI API key.
+api_key = REPLACE_WITH_YOUR_OPENAI_API_KEY
+
+# Published Agent Builder workflow ID for Governed Responsible AI Copilot v2.
+workflow_id = wf_REPLACE_WITH_YOUR_WORKFLOW_ID
+
+# Optional: pin a published workflow version if server.py is updated to use it.
+workflow_version = v1
